@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Okoński Z38</title>
+
+ <style>
+ #demo_Okoński {
+ color: red;
+ font-size: 40px;
+ }  
+ #OKO_1 {
+ color: red;
+ font-size: 1cm;
+ } 
+ #OKO_2 {
+ color: green;
+ font-size: 12mm;
+ } 
+ #OKO_3 {
+ color: blue;
+ font-size: 50px;
+ } 
+</style>
+</head>
+<html>
+ <body>
+ </script>
+ <div id="OKO_1">Okoński Z38</div><br>
+ <div id="OKO_2"> Pojęcie rozdzielczość ekranu/monitora oznacza szerokość × wysokość w pikselach. </div><br>
+ <div id="OKO_3"> Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach to liczba elementów wizualnych (pikseli) w poziomie i w pionie</div><br>
+<img src="nwm_1.png" alt="zrzut">
+<img src="nwm_2.png" alt="zrzut">
+ <p id="demo_Okoński"></p>
+ <script>
+ var w = window.innerWidth;
+ var h = window.innerHeight;
+ var x = document.getElementById("demo_Okoński");
+ x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + ".";
+
+ document.write("<font color=silver size=6>Twoja rozdzielczość ekranu to:</font>");
+ document.write("<font color=silver size=6>"+screen.width+"</font>");
+ document.write("<font color=silver size=6> na </font>");
+ document.write("<font color=silver size=6>"+screen.height+"</font>");
+
+ 
+ </script>
+ </body>
+</html>
+<!-- Okoński Z38_JS -->

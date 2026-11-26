@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 39</title>
+</head>
+<body>
+    <h1 style="color: green;">MENU</h1>
+
+    <p style="color: red; font-size: 24px;">1-CZERWONY</p>
+    <br>
+    <p style="color: blue; font-size: 24px;">2-NIEBIESKI</p>
+
+    <input type="button" name="Okonski" value="Oblicz" onclick="fun_oko()">
+
+    <script>
+    function fun_oko() {
+        var x_Oko = prompt("Podaj kolor", "");
+
+        if (x_Oko !== null) {
+            x_Oko = x_Oko.toLowerCase();
+
+            if (x_Oko == "1" || x_Oko == "czerwony") {
+                document.write('<h1 style="color: red;">Wczytałeś kolor czerwony</h1>');
+                document.write('<br><span style="font-size: 7px;">Wskazówka: wielkość o numerze 7 (size)</span>');
+            } else if (x_Oko == "2" || x_Oko == "niebieski") {
+                document.write('<h6 style="color: blue;">Wczytałeś kolor niebieski</h6>');
+                document.write('<br><span style="font-size: 1px;">Wskazówka: wielkość o numerze 1 (size)</span>');
+            } else {
+                document.write('<p style="color: gray;">Nie ma takiego koloru</p>');
+            }
+        }
+    }
+    </script>
+</body>
+</html>
