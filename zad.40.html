@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<meta charset="UTF-8">
+<title>Okoński Zadanie 40</title>
+<body>
+<div style="color:red;font-size:50px;">
+ <script language="JavaScript">
+var x=prompt("podaj argument x=","");
+ var x_Oko=parseFloat(x);
+
+document.write("Wykonał Dominik Okoński<br>");
+ document.write("czytany argument x="+x_Oko+"<br>");
+ function f_Oko(x_Oko) {
+ if(x_Oko>=2) {return 9;}
+ if((x_Oko>=-2)&&(x_Oko<0)) {return (x_Oko+1)*Math.pow(x_Oko,2);}
+ if(x_Oko>=0 && x_Oko<2) {return x_Oko*x_Oko*x_Oko+1;}
+ if(x_Oko<-2) {return 1;}
+
+ }
+ document.write("f="+f_Oko(x_Oko)+"<br>");
+ </script>
+</div>
+</body>
+</html>
+<!-- Okoński Z40_JS -->

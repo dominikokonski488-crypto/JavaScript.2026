@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<title>Zadanie JavaScript</title>
+<meta charset="utf-8">
+<style>
+h1 { text-transform: uppercase; }
+</style>
+</head>
+<body>
+<h1>Proste działania</h1>
+<label for="a">Podaj pierwszą liczbę:</label> <input type="number" id="a">
+<br><br>
+<label for="b">Podaj drugą liczbę:</label> <input type="number" id="b">
+<br><br>
+<input type="button" value="DODAWANIE" onclick="suma()">
+<input type="button" value="ODEJMOWANIE" onclick="roznica()">
+<input type="button" value="MNOŻENIE" onclick="iloczyn()">
+<input type="button" value="DZIELENIE" onclick="iloraz()">
+<div id="wynik" style="margin-top:20px;"></div>
+<script>
+
+    function teoria()
+{
+document.write("<font color=green size=4>pierwsza linia teorii</font>"+"<br>");
+document.write("<font color=red size=4>&lt;</font>"+"<font color=red size=4>label for=</font>"+"<font color=red size=4>&quot;</font>");
+document.write("<font color=red size=4>a</font>"+"<font color=red size=4>&quot;</font>"+"<font color=red size=4>&gt;</font>");
+document.write("<font color=red size=4>Podaj pierwszą liczbę:</font>");
+document.write("<font color=red size=4>&lt;</font>"+"<font color=red size=4>/label</font>"+"<font color=red size=4>&gt;</font>");
+document.write("<font color=red size=4>&lt;</font>"+"<font color=red size=4>input type=</font>"+"<font color=red size=4>&quot;</font>");
+document.write("<font color=red size=4>number</font>"+"<font color=red size=4>&quot;</font>");
+document.write("<font color=red size=4> id=</font>"+"<font color=red size=4>&quot;</font>");
+document.write("<font color=red size=4>a</font>"+"<font color=red size=4>&quot;</font>"+"<font color=red size=4>&gt;</font>"+"<br>");
+document.write("<font color=green size=4>wytłumaczenia</font>"+"<br>");
+document.write("<font color=red size=4>wykonanie numerycznego pola formularza z opisem 'Podaj pierwszą liczbę:' a nazwa pola to 'a' </font>"+"<br>");
+}
+
+function suma()
+{
+var a_Oko = document.getElementById("a").value;
+var b_Oko = document.getElementById("b").value;
+if (a_Oko == "" || b_Oko == "")
+{
+document.getElementById("wynik").innerHTML = "Proszę uzupełnid obie liczby.";
+} else
+{
+a_Oko = parseFloat(a_Oko);
+b_Oko = parseFloat(b_Oko);
+var suma_Oko = a_Oko + b_Oko;
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + suma_Oko;
+}
+//alert(a_Oko);
+//console.log(a_Oko);
+}
+function roznica()
+{
+var a_Oko = document.getElementById("a").value;
+var b_Oko = document.getElementById("b").value;
+if (a_Oko == "" || b_Oko == "")
+{
+document.getElementById("wynik").innerHTML = "Proszę uzupełnid obie liczby.";
+} else
+{
+a_Oko = parseFloat(a_Oko);
+b_Oko = parseFloat(b_Oko);
+var roznica_Oko = a_Oko - b_Oko;
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + roznica_Oko;
+}
+}
+function iloczyn()
+{
+var a_Oko = document.getElementById("a").value;
+var b_Oko = document.getElementById("b").value;
+if (a_Oko == "" || b_Oko == "")
+{
+document.getElementById("wynik").innerHTML = "Proszę uzupełnid obie liczby.";
+} else
+{
+a_Oko = parseFloat(a_Oko);
+b_Oko = parseFloat(b_Oko);
+var iloczyn_Oko = a_Oko * b_Oko;
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloczyn_Oko;
+}
+}
+function iloraz()
+{
+var a_Oko = document.getElementById("a").value;
+var b_Oko = document.getElementById("b").value;
+if (a_Oko == "" || b_Oko == "")
+{
+document.getElementById("wynik").innerHTML = "Proszę uzupełnid obie liczby.";
+} else
+{
+a_Oko = parseFloat(a_Oko);
+b_Oko = parseFloat(b_Oko);
+if (b_Oko == 0)
+{
+document.getElementById("wynik").innerHTML = "Nie wolno dzielid przez zero.";
+}
+else
+{
+var iloraz_Oko = a_Oko / b_Oko;
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloraz_Oko;
+}
+}
+}
+</script>
+</body>
+</html>
